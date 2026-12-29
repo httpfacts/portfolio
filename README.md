@@ -1,20 +1,42 @@
-# Anjali Shukla — Engineering Portfolio
+# Anjali Shukla · Cloud & DevOps Portfolio
 
-A dependency-free, responsive static portfolio with a command palette and interactive project demos. All demo outputs are explicitly illustrative; no live cloud or GitHub service is contacted.
+Personal portfolio of an M.Sc. Computer Science student in Mumbai, open to entry-level Cloud, DevOps and Platform Engineering roles.
+
+## Highlights
+
+- **NEXUS:** a policy-driven governance layer for self-healing CI/CD pipelines. Safe fixes become automatic PRs, while sensitive changes go to human review.
+- **Published research:** [NEXUS paper, JETIR, September 2026](https://jetir.org/viewpaperforall.php?paper=JETIR2609182)
+- **Interactive UI:** command palette (`Ctrl+K` / `Cmd+K`) and project drawers.
+
+> The demos on the site are illustrative simulations. They do not connect to live cloud or GitHub services.
+
+## Tech
+
+Plain HTML, CSS and JavaScript. No dependencies, build step or API keys.
 
 ## Run locally
-
-Open `dist/index.html` in a browser, or from the project folder run:
 
 ```sh
 python -m http.server 8080 --directory dist
 ```
 
-Then visit http://localhost:8080. To deploy using any static hosting service, publish the contents of `dist/`. No environment variables, build steps or API keys are required.
+Open http://localhost:8080
 
-- Ctrl+K / Cmd+K: open command palette.
-- Project cards: open interactive system drawers.
-- Resume: PDF in dist; LaTeX source in project directory.
-- All content lives in `dist/index.html`, styling in `dist/styles.css`, behavior in `dist/app.js`.
+## Deploy on Vercel
 
-Credential notes: Azure is marked as planned pending a confirmed pass; titles come from the existing résumé. NEXUS is the sole featured project; its interactive simulation does not create actual pull requests. Other projects can be added later. The downloaded résumé is a phone-redacted version of the existing LaTeX résumé.
+Import the repo, choose the **Other** preset, set Root Directory to `dist` and leave the build command empty.
+
+## Structure
+
+```
+dist/
+  index.html   content
+  styles.css   styling
+  app.js       behaviour
+  *.pdf        résumé
+*.tex          résumé source
+```
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/anjalishukla2609/) · [GitHub](https://github.com/httpfacts) · shuklaanjali059@gmail.com
