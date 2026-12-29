@@ -1,0 +1,58 @@
+\documentclass[letterpaper,10pt]{article}
+\usepackage[margin=0.58in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,enumitem,titlesec}
+\usepackage[hidelinks]{hyperref}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\titleformat{\section}{\large\scshape\raggedright}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+\setlist[itemize]{leftmargin=15pt,itemsep=2pt,topsep=3pt,parsep=0pt}
+\newcommand{\entry}[2]{\textbf{#1}\hfill #2\par}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Anjali Shukla}\\[3pt]
+Mumbai, Maharashtra $|$ \href{mailto:shuklaanjali059@gmail.com}{shuklaanjali059@gmail.com}\\[2pt]
+\href{https://www.linkedin.com/in/anjalishukla2609/}{linkedin.com/in/anjalishukla2609} $|$ \href{https://github.com/httpfacts}{github.com/httpfacts}
+\end{center}
+\vspace{-7pt}
+\section{Professional Summary}
+AWS-certified Cloud and DevOps engineering graduate pursuing an M.Sc. in Computer Science, with hands-on experience designing scalable AWS infrastructure, managing Linux servers, deploying containerized applications and troubleshooting cloud services. Familiar with IaaS, PaaS, SaaS, resilient architecture, infrastructure automation and CloudOps best practices.
+\section{Technical Skills}
+\textbf{Cloud Infrastructure:} AWS (EC2, VPC, IAM, S3, RDS, EFS, CloudFront, Route 53, CloudWatch), IaaS, PaaS, SaaS\\
+\textbf{Networking \& Architecture:} TCP/IP, DNS, subnets, routing, NAT, VPN, ALB, Auto Scaling, high availability, security groups, NACLs\\
+\textbf{CloudOps \& OS:} Linux (Ubuntu), server administration, resource monitoring, log analysis, troubleshooting, cost awareness\\
+\textbf{DevOps \& Automation:} Docker, Docker Compose, Git, GitHub Actions, Terraform (familiarity), Kubernetes (familiarity), Nginx\\
+\textbf{Programming:} Python, Bash, SQL
+\section{Projects}
+\entry{Scalable AWS Infrastructure \& CloudOps Labs}{AWS, Linux, CloudWatch}
+\begin{itemize}
+\item Designed multi-tier VPC architectures with public/private subnets, route tables, NAT gateways and security controls to isolate workloads and manage network access.
+\item Configured Application Load Balancer and EC2 Auto Scaling; executed a 200,000-request load test to observe scaling behavior under increased traffic.
+\item Configured RDS Multi-AZ and read replicas to explore database resilience, failover and read scalability; implemented VPC peering, Transit Gateway and site-to-site VPN labs.
+\item Troubleshot Linux and cloud networking issues using service logs, DNS checks and resource utilization commands; documented architecture and operational procedures.
+\end{itemize}
+\entry{NEXUS -- CI/CD Governance Platform}{AWS EC2, Docker, GitHub, Gemini}
+\begin{itemize}
+\item Deployed a containerized React and Node.js application on Ubuntu EC2 using Docker Compose and Nginx, separating frontend and backend services.
+\item Implemented policy-based classification of CI remediation changes to distinguish routine fixes from sensitive workflow and secret-related changes.
+\item Built multi-stage container images and configured application endpoints, environment variables and GitHub SSH authentication for deployment.
+\item Diagnosed deployment and service connectivity issues through container logs, endpoint checks and Linux troubleshooting commands.
+\end{itemize}
+\entry{Linux Infrastructure Troubleshooting Runbook}{AWS EC2, Bash, Linux}
+\begin{itemize}
+\item Investigated CPU, memory, disk and network utilization using ps, free, df, du and ss; inspected service status and system logs to isolate failures.
+\item Documented repeatable diagnostic steps and remediation procedures to support consistent cloud operations and incident troubleshooting.
+\end{itemize}
+\section{Certifications}
+\textbf{AWS Certified Cloud Practitioner} -- Oct 2026 $|$ \textbf{AWS Certified AI Practitioner} -- Sep 2026\\
+\textbf{Google Cloud Associate Cloud Engineer} $|$ Oracle Cloud Infrastructure Foundations
+\section{Education}
+\entry{MKES College, University of Mumbai}{Expected 2027}
+M.Sc. Computer Science \hfill CGPA: 8.55/10\\[3pt]
+\entry{VIVA College, University of Mumbai}{2022 -- 2025}
+B.Sc. Computer Science \hfill CGPA: 7.52/10
+\end{document}
