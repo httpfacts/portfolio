@@ -1,0 +1,37 @@
+Source: httpfacts/Nexus-Governance-CI-Pipeline @ 16febead25be0fff4ebcc0d3f9d3c072d5d156fe
+Reproduced locally: 2026-12-30 IST
+
+$ node cli.js src/orders.js tests/orders.test.js
+NEXUS classifier -- 2 file(s)
+
+  [data-plane ]  src/orders.js
+              matched: **/src/**
+  [data-plane ]  tests/orders.test.js
+              matched: **/*.test.*
+
+Verdict: AUTO_MERGE_ELIGIBLE
+All files in this changeset match data-plane patterns. NEXUS allows this fix to be auto-proposed (and, depending on team policy, auto-merged) without human escalation.
+Exit code: 0
+
+$ node cli.js src/orders.js .github/workflows/deploy.yml
+NEXUS classifier -- 2 file(s)
+
+  [data-plane ]  src/orders.js
+              matched: **/src/**
+  [control-plane]  .github/workflows/deploy.yml
+              matched: **/.github/workflows/**
+
+Verdict: ESCALATE_TO_HUMAN
+At least one file in this changeset matches a control-plane pattern. The entire changeset is blocked and routed to a human reviewer, even if other files in the same diff are safe data-plane changes.
+Exit code: 1
+
+$ node cli.js unknown.config
+NEXUS classifier -- 1 file(s)
+
+  [control-plane]  unknown.config
+              no rule matched -- defaulted to control-plane
+
+Verdict: ESCALATE_TO_HUMAN
+At least one file in this changeset matches a control-plane pattern. The entire changeset is blocked and routed to a human reviewer, even if other files in the same diff are safe data-plane changes.
+Exit code: 1
+
