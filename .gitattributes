@@ -1,0 +1,6 @@
+# Keep first-party code visible in GitHub diffs and language statistics.
+index.html linguist-generated=false
+src/** linguist-generated=false
+vendor/** linguist-vendored=true linguist-generated=true
+*.pdf binary
+*.png binary

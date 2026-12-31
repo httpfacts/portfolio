@@ -1,44 +1,595 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f5f6fa"><title>Anjali Shukla | Build what keeps the cloud running.</title><meta name="description" content="Welcome. Anjali Shukla is an AWS-certified Cloud &amp; DevOps Engineer. Explore her interactive cloud engine, NEXUS, and engineering evidence."><link rel="icon" type="image/svg+xml" href="icon.svg"><link rel="stylesheet" href="styles.css"></head>
-<body><a class="skip" href="#main">Skip to content</a><header class="nav"><a class="brand" href="#home"><span class="symbol" aria-hidden="true"><i></i><i></i><i></i></span><span>Anjali Shukla</span></a><nav aria-label="Main navigation"><a href="#engine">The engine</a><a href="#nexus">NEXUS</a><a href="#credentials">Credentials</a></nav><div class="nav-right"><button id="openCommand" class="command" aria-label="Open command palette">⌕ <kbd>Ctrl K</kbd></button><a class="nav-cta" href="#contact">Get in touch</a></div></header>
-<main id="main">
-<section class="hero" id="home">
-<div class="hero-orbit" aria-hidden="true"></div>
-<div class="hero-copy"><span class="available"><i></i> CLOUD · DEVOPS · AI AUTOMATION</span><h1 class="hero-welcome">Welcome,<br><span>Anjali this side..</span></h1><p class="hero-role">Cloud &amp; DevOps Engineer.<br>AI-assisted automation.</p><p class="hero-bio">I build cloud infrastructure, automate software delivery and design tools that make systems more reliable. AWS certified in cloud and AI, with published research on CI/CD governance.</p><div class="hero-actions"><a href="#engine" class="btn dark">Explore my engine</a><a class="btn outline" href="Anjali_Shukla_Cloud_DevOps_Resume.pdf" download>Download résumé</a></div><div class="hero-meta"><span>Mumbai, India</span><span>2× AWS Certified</span></div></div>
-<div class="hero-object" id="heroObject">
-<div class="stage-caption"><span>AS / ENGINEERING SERIES</span><span>001</span></div>
-<div id="engineCanvas" class="canvas" role="img" aria-label="Interactive 3D model of three computing layers: cloud infrastructure, DevOps automation, and AI-assisted governance. Drag to rotate.">
-<div class="fallback" aria-hidden="true"><div class="fplate fbase"></div><div class="fplate fmid"></div><div class="fplate ftop"><span>AS</span></div></div>
-</div>
-<div class="object-label"><span class="mode-dot" id="modeDot"></span><div><strong id="modeTitle">The engineering engine.</strong><span id="modeSubtitle">Three layers. One goal: reliable systems.</span></div></div>
-<div class="stage-modes" role="group" aria-label="Select a 3D engine layer"><button class="stage-mode is-selected" data-stage-mode="overview">All layers</button><button class="stage-mode" data-stage-mode="cloud">Cloud</button><button class="stage-mode" data-stage-mode="devops">DevOps</button><button class="stage-mode" data-stage-mode="ai">AI</button></div><div class="stage-actions"><button id="explode" class="stage-btn" aria-pressed="false"><span class="explode-icon">⊞</span> Explode view</button><button id="rotate" class="stage-btn" aria-pressed="true">Pause rotation</button></div>
-<div class="stage-help">DRAG TO ROTATE <span>·</span> EXPLORE EACH LAYER</div>
-</div>
-<div class="hero-bottom"><span>BUILD. AUTOMATE. OPERATE.</span><a href="#engine">Discover the architecture <span>↓</span></a></div>
-</section>
-<section id="engine" class="engine-section section">
-<div class="section-intro"><p class="kicker">THE ENGINEERING STACK</p><h2>Three layers.<br><span class="gradient">One mindset.</span></h2><p>Infrastructure, automation, and intelligence are not separate interests. They are the pieces of a reliable, repeatable system.</p></div>
-<div class="layer-tabs" role="tablist" aria-label="Explore engineering layers">
-<button class="layer-tab selected" data-mode="cloud" role="tab" aria-selected="true" aria-controls="layer-panel"><span class="tab-index">01</span><span class="tab-title">Cloud infrastructure</span><span class="chip-icon cloud-icon">☁</span></button>
-<button class="layer-tab" data-mode="devops" role="tab" aria-selected="false" aria-controls="layer-panel"><span class="tab-index">02</span><span class="tab-title">DevOps automation</span><span class="chip-icon devops-icon">∞</span></button>
-<button class="layer-tab" data-mode="ai" role="tab" aria-selected="false" aria-controls="layer-panel"><span class="tab-index">03</span><span class="tab-title">AI governance</span><span class="chip-icon ai-icon">✳</span></button>
-</div>
-<div class="layer-panel" id="layer-panel" role="tabpanel" tabindex="0" aria-live="polite">
-<div class="layer-art" id="layerArt" aria-hidden="true"><div class="cloud-graphic"><div class="g-node node-in">Traffic</div><div class="g-line"></div><div class="g-node node-core">ALB</div><div class="g-line"></div><div class="g-stack"><div>EC2</div><div>EC2</div><div>EC2</div></div><div class="g-line"></div><div class="g-node node-db">RDS</div></div></div>
-<div class="layer-content"><p class="kicker" id="layerKicker">01 / CLOUD INFRASTRUCTURE</p><h3 id="layerHeading">Make infrastructure dependable.</h3><p id="layerCopy">I've built AWS labs around networks, compute, load balancing and data resilience: VPCs, private/public subnets, ALB and EC2 Auto Scaling, RDS Multi-AZ, and site-to-site VPNs.</p><div id="layerChips" class="chips"><span>AWS</span><span>Linux</span><span>VPC</span><span>EC2</span><span>CloudWatch</span></div></div>
-</div>
-</section>
-<section class="nexus-section" id="nexus">
-<div class="nexus-inner"><div class="nexus-top"><div><p class="kicker light">THE FLAGSHIP / NEXUS</p><h2>AI can fix code.<br><span>Who governs the fix?</span></h2><p class="nexus-lead">NEXUS is a policy-driven CI/CD governance framework. It separates routine code repairs from sensitive workflow changes, so automation never bypasses human approval.</p><div class="nexus-actions"><a class="btn white" href="https://github.com/httpfacts/Nexus-Governance-CI-Pipeline" target="_blank" rel="noopener">Explore the source</a><button class="btn glass" id="openDemo">Try NEXUS demo</button></div></div><aside class="nexus-mark" aria-hidden="true"><div class="nexus-emblem"><span>N</span><i></i><b></b></div><span>POLICY-DRIVEN<br>CI/CD GOVERNANCE</span></aside></div>
-<div class="product-frame"><div class="browserbar"><span class="traffic"><i></i><i></i><i></i></span><span>NEXUS / Check pipeline</span><span class="recording">● ORIGINAL PRODUCT RECORDING</span></div><img src="assets/nexus-pipeline.png" alt="Real NEXUS application screenshot: failed CI run with data-plane and control-plane classifications" width="1000" height="684" loading="lazy"></div>
-<div class="feature-strip"><div><strong>Observe.</strong><p>GitHub integration identifies failing runs and relevant log excerpts.</p></div><div><strong>Decide.</strong><p>The YAML policy classifier distinguishes safe changes from sensitive ones.</p></div><div><strong>Govern.</strong><p>Open safe PRs where eligible; route risky changes to review.</p></div></div>
-<div class="proof-block"><div><p class="kicker light">REAL EVIDENCE / REPRODUCIBLE</p><h3>Not just a concept.</h3><p>Classifier tests reproduced from the public source commit <code>16febea</code>. Safe changes returned exit 0; mixed-risk and unknown files escalated with exit 1.</p><a class="light-link" href="assets/nexus-classifier-run.txt" target="_blank">Inspect the command transcript</a></div><img class="terminal" src="assets/classifier-proof.png" alt="Actual local classifier command results with exit codes" width="1200" height="300" loading="lazy"></div>
-<div class="gallery"><figure><img src="assets/nexus-suggestion.png" alt="Real NEXUS editable automated repair suggestion" width="1000" height="684" loading="lazy"><figcaption>Generated repair suggestion · original app recording</figcaption></figure><figure><img src="assets/nexus-review.png" alt="Real NEXUS high-risk approval boundary" width="1000" height="684" loading="lazy"><figcaption>Human review required · original app recording</figcaption></figure></div>
-</div></section>
-<section class="section field" id="fieldwork"><div class="section-intro"><p class="kicker">HANDS-ON CLOUD ENGINEERING</p><h2>The cloud,<br><span class="gradient">made tangible.</span></h2><p>Hands-on exercises across AWS networking, availability, connectivity, and Linux operations. The goal is knowing why an architecture works and how to debug it when it doesn't.</p></div><div class="lab-visual"><img src="assets/cloud-labs.png" alt="Illustrated AWS lab architectures: load balancer to EC2 Auto Scaling and RDS, and Tokyo-Seoul site-to-site VPN" width="1200" height="310" loading="lazy"><span>ARCHITECTURE ILLUSTRATIONS · LAB ENVIRONMENTS</span></div><div class="lab-list"><div><span>01</span><h3>Network.</h3><p>Subnets, routing, NAT, VPC endpoints, Transit Gateway and VPN.</p></div><div><span>02</span><h3>Scale.</h3><p>Application Load Balancer, EC2 Auto Scaling, RDS Multi-AZ and read replicas.</p></div><div><span>03</span><h3>Operate.</h3><p>Linux logs, resource utilization, DNS checks, service health and deployment troubleshooting.</p></div></div><a class="btn outline" href="https://www.linkedin.com/in/anjalishukla2609/" target="_blank" rel="noopener">View my LinkedIn lab posts</a></section>
-<section class="cert-section" id="credentials"><div class="section cert-inner"><div class="section-intro"><p class="kicker">CREDENTIALS &amp; RESEARCH</p><h2>Built on<br><span class="gradient">foundations.</span></h2><p>Verified AWS cloud and AI certifications, practical training, and engineering research.</p></div><div class="cert-pair"><a class="cert-card" href="https://www.credly.com/badges/e6ff1170-696e-4adb-877c-8f260c159302/public_url" target="_blank" rel="noopener"><img src="assets/aws-cloud-practitioner.png" alt="AWS Certified Cloud Practitioner badge" loading="lazy"><div><span class="kicker">OCT 2026 · AWS</span><h3>Cloud Practitioner</h3><span class="cert-verify">Verify credential</span></div></a><a class="cert-card" href="https://www.credly.com/badges/c3afaa90-b7f0-4211-bc0d-f76e9cb1d44c/public_url" target="_blank" rel="noopener"><img src="assets/aws-ai-practitioner.png" alt="AWS Certified AI Practitioner badge" loading="lazy"><div><span class="kicker">SEP 2026 · AWS</span><h3>AI Practitioner</h3><span class="cert-verify">Verify credential</span></div></a></div><div class="credentials-more"><div><h3>Cloud credentials</h3><p>Oracle Cloud Infrastructure Foundations · Google Cloud Associate Cloud Engineer</p></div><div><h3>Practical training</h3><p>Zscaler Networking Virtual Internship, EduSkills · Apr–Jun 2026</p></div></div><div class="paper"><div class="paper-icon" aria-hidden="true"><i></i><span>§</span></div><div><p class="kicker">PUBLISHED RESEARCH · JETIR, SEPTEMBER 2026</p><h3>NEXUS: A Policy-Driven Governance Layer for Authority Transfer in Self-Healing CI/CD Pipelines</h3><p>Co-author · auditable governance for AI-assisted remediation</p></div><a class="btn dark" href="https://jetir.org/viewpaperforall.php?paper=JETIR2609182" target="_blank" rel="noopener">Read the paper</a></div></div></section>
-<section class="section about" id="about"><div><p class="kicker">BEHIND THE ENGINE</p><h2>Built to solve.<br>Driven by curiosity<span class="dot-text">.</span></h2><p>I'm Anjali Shukla, a Cloud &amp; DevOps Engineer based in Mumbai. I focus on the systems behind applications: infrastructure, networking, containerized deployments and intelligent automation.</p><p>My work brings together practical AWS infrastructure, Docker-based deployment, and policy-driven automation. NEXUS is an example of how I turn an engineering problem into a working tool with verifiable evidence.</p></div><div class="timeline"><article><span>INFRASTRUCTURE</span><h3>Cloud engineering</h3><p>AWS networking, resilient architectures and Linux troubleshooting.</p></article><article><span>DELIVERY</span><h3>DevOps automation</h3><p>Containerized applications, Docker Compose and CI/CD governance.</p></article><article><span>INTELLIGENCE</span><h3>AI-assisted tooling</h3><p>Policy-driven automation, human approval boundaries and reproducible evidence.</p></article></div></section>
-<section class="contact" id="contact"><div class="contact-glow"></div><div class="contact-inner"><p class="kicker light"><i class="status-dot"></i> CONNECT &amp; COLLABORATE</p><h2>Let's build<br>what's next<span>.</span></h2><p>Cloud Engineering · DevOps · Infrastructure · AI Automation</p><div class="contact-actions"><a class="btn white" href="mailto:shuklaanjali059@gmail.com">Email Anjali</a><button class="btn glass copy">Copy email</button><a class="btn glass" href="Anjali_Shukla_Cloud_DevOps_Resume.pdf" download>Download résumé</a></div><div class="contact-links"><a href="https://www.linkedin.com/in/anjalishukla2609/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/httpfacts" target="_blank" rel="noopener">GitHub</a></div></div></section>
-</main><footer><span>© 2026 Anjali Shukla</span><span>Mumbai, India <span id="clock"></span></span><a href="#home">Back to top</a></footer>
-<dialog id="demoDialog"><div class="dialog-bar"><span>NEXUS / Interactive demonstration</span><button class="close" data-close="demoDialog" aria-label="Close NEXUS demo">×</button></div><div class="demo-body"><p class="kicker">SIMULATION · NO LIVE REPOSITORY OR PR</p><h2>Govern the fix.</h2><p>Choose an example failure and watch the policy boundary route it. This is an illustrative interactive demonstration; real code and evidence are linked on the page.</p><div class="demo-controls"><label for="failure">Failure scenario</label><select id="failure"><option value="test">Failing application test</option><option value="workflow">Workflow permissions change</option><option value="secret">Secret configuration change</option></select><button id="runNexus" class="btn dark">Run simulation</button></div><pre id="nexusLog" class="log" aria-live="polite">Ready to analyze the selected example.</pre><div id="nexusVerdict" class="verdict">AWAITING INPUT</div></div></dialog>
-<dialog id="commandDialog" class="command-dialog"><div class="dialog-bar"><span>Command palette</span><button class="close" data-close="commandDialog" aria-label="Close command palette">×</button></div><label class="command-input"><span>⌕</span><input id="commandInput" placeholder="Jump to a section or type whoami…" autocomplete="off" aria-label="Search commands"></label><div id="commandList"></div><pre id="commandOutput" hidden aria-live="polite"></pre></dialog><div id="toast" class="toast" role="status" aria-live="polite"></div>
-<script src="app.js" defer></script><script type="module" src="engine.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f5f6fa" />
+    <title>Anjali Shukla | Build what keeps the cloud running.</title>
+    <meta
+      name="description"
+      content="Welcome. Anjali Shukla is an AWS-certified Cloud &amp; DevOps Engineer. Explore her interactive cloud engine, NEXUS, and engineering evidence."
+    />
+    <link rel="icon" type="image/svg+xml" href="assets/images/icon.svg" />
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="nav">
+      <a class="brand" href="#home"
+        ><span class="symbol" aria-hidden="true"><i></i><i></i><i></i></span
+        ><span>Anjali Shukla</span></a
+      >
+      <nav aria-label="Main navigation">
+        <a href="#engine">The engine</a><a href="#nexus">NEXUS</a
+        ><a href="#credentials">Credentials</a>
+      </nav>
+      <div class="nav-right">
+        <button
+          id="openCommand"
+          class="command"
+          aria-label="Open command palette"
+        >
+          ⌕ <kbd>Ctrl K</kbd></button
+        ><a class="nav-cta" href="#contact">Get in touch</a>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero" id="home">
+        <div class="hero-orbit" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <span class="available"><i></i> CLOUD · DEVOPS · AI AUTOMATION</span>
+          <h1 class="hero-welcome">
+            Welcome,<br /><span>Anjali this side..</span>
+          </h1>
+          <p class="hero-role">
+            Cloud &amp; DevOps Engineer.<br />AI-assisted automation.
+          </p>
+          <p class="hero-bio">
+            I build cloud infrastructure, automate software delivery and design
+            tools that make systems more reliable. AWS certified in cloud and
+            AI, with published research on CI/CD governance.
+          </p>
+          <div class="hero-actions">
+            <a href="#engine" class="btn dark">Explore my engine</a
+            ><a
+              class="btn outline"
+              href="assets/documents/Anjali_Shukla_Cloud_DevOps_Resume.pdf"
+              download
+              >Download résumé</a
+            >
+          </div>
+          <div class="hero-meta">
+            <span>Mumbai, India</span><span>2× AWS Certified</span>
+          </div>
+        </div>
+        <div class="hero-object" id="heroObject">
+          <div class="stage-caption">
+            <span>AS / ENGINEERING SERIES</span><span>001</span>
+          </div>
+          <div
+            id="engineCanvas"
+            class="canvas"
+            role="img"
+            aria-label="Interactive 3D model of three computing layers: cloud infrastructure, DevOps automation, and AI-assisted governance. Drag to rotate."
+          >
+            <div class="fallback" aria-hidden="true">
+              <div class="fplate fbase"></div>
+              <div class="fplate fmid"></div>
+              <div class="fplate ftop"><span>AS</span></div>
+            </div>
+          </div>
+          <div class="object-label">
+            <span class="mode-dot" id="modeDot"></span>
+            <div>
+              <strong id="modeTitle">The engineering engine.</strong
+              ><span id="modeSubtitle"
+                >Three layers. One goal: reliable systems.</span
+              >
+            </div>
+          </div>
+          <div
+            class="stage-modes"
+            role="group"
+            aria-label="Select a 3D engine layer"
+          >
+            <button class="stage-mode is-selected" data-stage-mode="overview">
+              All layers</button
+            ><button class="stage-mode" data-stage-mode="cloud">Cloud</button
+            ><button class="stage-mode" data-stage-mode="devops">DevOps</button
+            ><button class="stage-mode" data-stage-mode="ai">AI</button>
+          </div>
+          <div class="stage-actions">
+            <button id="explode" class="stage-btn" aria-pressed="false">
+              <span class="explode-icon">⊞</span> Explode view</button
+            ><button id="rotate" class="stage-btn" aria-pressed="true">
+              Pause rotation
+            </button>
+          </div>
+          <div class="stage-help">
+            DRAG TO ROTATE <span>·</span> EXPLORE EACH LAYER
+          </div>
+        </div>
+        <div class="hero-bottom">
+          <span>BUILD. AUTOMATE. OPERATE.</span
+          ><a href="#engine">Discover the architecture <span>↓</span></a>
+        </div>
+      </section>
+      <section id="engine" class="engine-section section">
+        <div class="section-intro">
+          <p class="kicker">THE ENGINEERING STACK</p>
+          <h2>Three layers.<br /><span class="gradient">One mindset.</span></h2>
+          <p>
+            Infrastructure, automation, and intelligence are not separate
+            interests. They are the pieces of a reliable, repeatable system.
+          </p>
+        </div>
+        <div
+          class="layer-tabs"
+          role="tablist"
+          aria-label="Explore engineering layers"
+        >
+          <button
+            class="layer-tab selected"
+            data-mode="cloud"
+            role="tab"
+            aria-selected="true"
+            aria-controls="layer-panel"
+          >
+            <span class="tab-index">01</span
+            ><span class="tab-title">Cloud infrastructure</span
+            ><span class="chip-icon cloud-icon">☁</span>
+          </button>
+          <button
+            class="layer-tab"
+            data-mode="devops"
+            role="tab"
+            aria-selected="false"
+            aria-controls="layer-panel"
+          >
+            <span class="tab-index">02</span
+            ><span class="tab-title">DevOps automation</span
+            ><span class="chip-icon devops-icon">∞</span>
+          </button>
+          <button
+            class="layer-tab"
+            data-mode="ai"
+            role="tab"
+            aria-selected="false"
+            aria-controls="layer-panel"
+          >
+            <span class="tab-index">03</span
+            ><span class="tab-title">AI governance</span
+            ><span class="chip-icon ai-icon">✳</span>
+          </button>
+        </div>
+        <div
+          class="layer-panel"
+          id="layer-panel"
+          role="tabpanel"
+          tabindex="0"
+          aria-live="polite"
+        >
+          <div class="layer-art" id="layerArt" aria-hidden="true">
+            <div class="cloud-graphic">
+              <div class="g-node node-in">Traffic</div>
+              <div class="g-line"></div>
+              <div class="g-node node-core">ALB</div>
+              <div class="g-line"></div>
+              <div class="g-stack">
+                <div>EC2</div>
+                <div>EC2</div>
+                <div>EC2</div>
+              </div>
+              <div class="g-line"></div>
+              <div class="g-node node-db">RDS</div>
+            </div>
+          </div>
+          <div class="layer-content">
+            <p class="kicker" id="layerKicker">01 / CLOUD INFRASTRUCTURE</p>
+            <h3 id="layerHeading">Make infrastructure dependable.</h3>
+            <p id="layerCopy">
+              I've built AWS labs around networks, compute, load balancing and
+              data resilience: VPCs, private/public subnets, ALB and EC2 Auto
+              Scaling, RDS Multi-AZ, and site-to-site VPNs.
+            </p>
+            <div id="layerChips" class="chips">
+              <span>AWS</span><span>Linux</span><span>VPC</span><span>EC2</span
+              ><span>CloudWatch</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="nexus-section" id="nexus">
+        <div class="nexus-inner">
+          <div class="nexus-top">
+            <div>
+              <p class="kicker light">THE FLAGSHIP / NEXUS</p>
+              <h2>AI can fix code.<br /><span>Who governs the fix?</span></h2>
+              <p class="nexus-lead">
+                NEXUS is a policy-driven CI/CD governance framework. It
+                separates routine code repairs from sensitive workflow changes,
+                so automation never bypasses human approval.
+              </p>
+              <div class="nexus-actions">
+                <a
+                  class="btn white"
+                  href="https://github.com/httpfacts/Nexus-Governance-CI-Pipeline"
+                  target="_blank"
+                  rel="noopener"
+                  >Explore the source</a
+                ><button class="btn glass" id="openDemo">Try NEXUS demo</button>
+              </div>
+            </div>
+            <aside class="nexus-mark" aria-hidden="true">
+              <div class="nexus-emblem"><span>N</span><i></i><b></b></div>
+              <span>POLICY-DRIVEN<br />CI/CD GOVERNANCE</span>
+            </aside>
+          </div>
+          <div class="product-frame">
+            <div class="browserbar">
+              <span class="traffic"><i></i><i></i><i></i></span
+              ><span>NEXUS / Check pipeline</span
+              ><span class="recording">● ORIGINAL PRODUCT RECORDING</span>
+            </div>
+            <img
+              src="assets/images/nexus-pipeline.png"
+              alt="Real NEXUS application screenshot: failed CI run with data-plane and control-plane classifications"
+              width="1000"
+              height="684"
+              loading="lazy"
+            />
+          </div>
+          <div class="feature-strip">
+            <div>
+              <strong>Observe.</strong>
+              <p>
+                GitHub integration identifies failing runs and relevant log
+                excerpts.
+              </p>
+            </div>
+            <div>
+              <strong>Decide.</strong>
+              <p>
+                The YAML policy classifier distinguishes safe changes from
+                sensitive ones.
+              </p>
+            </div>
+            <div>
+              <strong>Govern.</strong>
+              <p>
+                Open safe PRs where eligible; route risky changes to review.
+              </p>
+            </div>
+          </div>
+          <div class="proof-block">
+            <div>
+              <p class="kicker light">REAL EVIDENCE / REPRODUCIBLE</p>
+              <h3>Not just a concept.</h3>
+              <p>
+                Classifier tests reproduced from the public source commit
+                <code>16febea</code>. Safe changes returned exit 0; mixed-risk
+                and unknown files escalated with exit 1.
+              </p>
+              <a
+                class="light-link"
+                href="assets/evidence/nexus-classifier-run.txt"
+                target="_blank"
+                >Inspect the command transcript</a
+              >
+            </div>
+            <img
+              class="terminal"
+              src="assets/images/classifier-proof.png"
+              alt="Actual local classifier command results with exit codes"
+              width="1200"
+              height="300"
+              loading="lazy"
+            />
+          </div>
+          <div class="gallery">
+            <figure>
+              <img
+                src="assets/images/nexus-suggestion.png"
+                alt="Real NEXUS editable automated repair suggestion"
+                width="1000"
+                height="684"
+                loading="lazy"
+              />
+              <figcaption>
+                Generated repair suggestion · original app recording
+              </figcaption>
+            </figure>
+            <figure>
+              <img
+                src="assets/images/nexus-review.png"
+                alt="Real NEXUS high-risk approval boundary"
+                width="1000"
+                height="684"
+                loading="lazy"
+              />
+              <figcaption>
+                Human review required · original app recording
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+      <section class="section field" id="fieldwork">
+        <div class="section-intro">
+          <p class="kicker">HANDS-ON CLOUD ENGINEERING</p>
+          <h2>The cloud,<br /><span class="gradient">made tangible.</span></h2>
+          <p>
+            Hands-on exercises across AWS networking, availability,
+            connectivity, and Linux operations. The goal is knowing why an
+            architecture works and how to debug it when it doesn't.
+          </p>
+        </div>
+        <div class="lab-visual">
+          <img
+            src="assets/images/cloud-labs.png"
+            alt="Illustrated AWS lab architectures: load balancer to EC2 Auto Scaling and RDS, and Tokyo-Seoul site-to-site VPN"
+            width="1200"
+            height="310"
+            loading="lazy"
+          /><span>ARCHITECTURE ILLUSTRATIONS · LAB ENVIRONMENTS</span>
+        </div>
+        <div class="lab-list">
+          <div>
+            <span>01</span>
+            <h3>Network.</h3>
+            <p>
+              Subnets, routing, NAT, VPC endpoints, Transit Gateway and VPN.
+            </p>
+          </div>
+          <div>
+            <span>02</span>
+            <h3>Scale.</h3>
+            <p>
+              Application Load Balancer, EC2 Auto Scaling, RDS Multi-AZ and read
+              replicas.
+            </p>
+          </div>
+          <div>
+            <span>03</span>
+            <h3>Operate.</h3>
+            <p>
+              Linux logs, resource utilization, DNS checks, service health and
+              deployment troubleshooting.
+            </p>
+          </div>
+        </div>
+        <a
+          class="btn outline"
+          href="https://www.linkedin.com/in/anjalishukla2609/"
+          target="_blank"
+          rel="noopener"
+          >View my LinkedIn lab posts</a
+        >
+      </section>
+      <section class="cert-section" id="credentials">
+        <div class="section cert-inner">
+          <div class="section-intro">
+            <p class="kicker">CREDENTIALS &amp; RESEARCH</p>
+            <h2>Built on<br /><span class="gradient">foundations.</span></h2>
+            <p>
+              Verified AWS cloud and AI certifications, practical training, and
+              engineering research.
+            </p>
+          </div>
+          <div class="cert-pair">
+            <a
+              class="cert-card"
+              href="https://www.credly.com/badges/e6ff1170-696e-4adb-877c-8f260c159302/public_url"
+              target="_blank"
+              rel="noopener"
+              ><img
+                src="assets/images/aws-cloud-practitioner.png"
+                alt="AWS Certified Cloud Practitioner badge"
+                loading="lazy"
+              />
+              <div>
+                <span class="kicker">OCT 2026 · AWS</span>
+                <h3>Cloud Practitioner</h3>
+                <span class="cert-verify">Verify credential</span>
+              </div></a
+            ><a
+              class="cert-card"
+              href="https://www.credly.com/badges/c3afaa90-b7f0-4211-bc0d-f76e9cb1d44c/public_url"
+              target="_blank"
+              rel="noopener"
+              ><img
+                src="assets/images/aws-ai-practitioner.png"
+                alt="AWS Certified AI Practitioner badge"
+                loading="lazy"
+              />
+              <div>
+                <span class="kicker">SEP 2026 · AWS</span>
+                <h3>AI Practitioner</h3>
+                <span class="cert-verify">Verify credential</span>
+              </div></a
+            >
+          </div>
+          <div class="credentials-more">
+            <div>
+              <h3>Cloud credentials</h3>
+              <p>
+                Oracle Cloud Infrastructure Foundations · Google Cloud Associate
+                Cloud Engineer
+              </p>
+            </div>
+            <div>
+              <h3>Practical training</h3>
+              <p>
+                Zscaler Networking Virtual Internship, EduSkills · Apr–Jun 2026
+              </p>
+            </div>
+          </div>
+          <div class="paper">
+            <div class="paper-icon" aria-hidden="true">
+              <i></i><span>§</span>
+            </div>
+            <div>
+              <p class="kicker">PUBLISHED RESEARCH · JETIR, SEPTEMBER 2026</p>
+              <h3>
+                NEXUS: A Policy-Driven Governance Layer for Authority Transfer
+                in Self-Healing CI/CD Pipelines
+              </h3>
+              <p>
+                Co-author · auditable governance for AI-assisted remediation
+              </p>
+            </div>
+            <a
+              class="btn dark"
+              href="https://jetir.org/viewpaperforall.php?paper=JETIR2609182"
+              target="_blank"
+              rel="noopener"
+              >Read the paper</a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="section about" id="about">
+        <div>
+          <p class="kicker">BEHIND THE ENGINE</p>
+          <h2>
+            Built to solve.<br />Driven by curiosity<span class="dot-text"
+              >.</span
+            >
+          </h2>
+          <p>
+            I'm Anjali Shukla, a Cloud &amp; DevOps Engineer based in Mumbai. I
+            focus on the systems behind applications: infrastructure,
+            networking, containerized deployments and intelligent automation.
+          </p>
+          <p>
+            My work brings together practical AWS infrastructure, Docker-based
+            deployment, and policy-driven automation. NEXUS is an example of how
+            I turn an engineering problem into a working tool with verifiable
+            evidence.
+          </p>
+        </div>
+        <div class="timeline">
+          <article>
+            <span>INFRASTRUCTURE</span>
+            <h3>Cloud engineering</h3>
+            <p>
+              AWS networking, resilient architectures and Linux troubleshooting.
+            </p>
+          </article>
+          <article>
+            <span>DELIVERY</span>
+            <h3>DevOps automation</h3>
+            <p>
+              Containerized applications, Docker Compose and CI/CD governance.
+            </p>
+          </article>
+          <article>
+            <span>INTELLIGENCE</span>
+            <h3>AI-assisted tooling</h3>
+            <p>
+              Policy-driven automation, human approval boundaries and
+              reproducible evidence.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section class="contact" id="contact">
+        <div class="contact-glow"></div>
+        <div class="contact-inner">
+          <p class="kicker light">
+            <i class="status-dot"></i> CONNECT &amp; COLLABORATE
+          </p>
+          <h2>Let's build<br />what's next<span>.</span></h2>
+          <p>Cloud Engineering · DevOps · Infrastructure · AI Automation</p>
+          <div class="contact-actions">
+            <a class="btn white" href="mailto:shuklaanjali059@gmail.com"
+              >Email Anjali</a
+            ><button class="btn glass copy">Copy email</button
+            ><a
+              class="btn glass"
+              href="assets/documents/Anjali_Shukla_Cloud_DevOps_Resume.pdf"
+              download
+              >Download résumé</a
+            >
+          </div>
+          <div class="contact-links">
+            <a
+              href="https://www.linkedin.com/in/anjalishukla2609/"
+              target="_blank"
+              rel="noopener"
+              >LinkedIn</a
+            ><a
+              href="https://github.com/httpfacts"
+              target="_blank"
+              rel="noopener"
+              >GitHub</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span>© 2026 Anjali Shukla</span
+      ><span>Mumbai, India <span id="clock"></span></span
+      ><a href="#home">Back to top</a>
+    </footer>
+    <dialog id="demoDialog">
+      <div class="dialog-bar">
+        <span>NEXUS / Interactive demonstration</span
+        ><button
+          class="close"
+          data-close="demoDialog"
+          aria-label="Close NEXUS demo"
+        >
+          ×
+        </button>
+      </div>
+      <div class="demo-body">
+        <p class="kicker">SIMULATION · NO LIVE REPOSITORY OR PR</p>
+        <h2>Govern the fix.</h2>
+        <p>
+          Choose an example failure and watch the policy boundary route it. This
+          is an illustrative interactive demonstration; real code and evidence
+          are linked on the page.
+        </p>
+        <div class="demo-controls">
+          <label for="failure">Failure scenario</label
+          ><select id="failure">
+            <option value="test">Failing application test</option>
+            <option value="workflow">Workflow permissions change</option>
+            <option value="secret">Secret configuration change</option></select
+          ><button id="runNexus" class="btn dark">Run simulation</button>
+        </div>
+        <pre id="nexusLog" class="log" aria-live="polite">
+Ready to analyze the selected example.</pre
+        >
+        <div id="nexusVerdict" class="verdict">AWAITING INPUT</div>
+      </div>
+    </dialog>
+    <dialog id="commandDialog" class="command-dialog">
+      <div class="dialog-bar">
+        <span>Command palette</span
+        ><button
+          class="close"
+          data-close="commandDialog"
+          aria-label="Close command palette"
+        >
+          ×
+        </button>
+      </div>
+      <label class="command-input"
+        ><span>⌕</span
+        ><input
+          id="commandInput"
+          placeholder="Jump to a section or type whoami…"
+          autocomplete="off"
+          aria-label="Search commands"
+      /></label>
+      <div id="commandList"></div>
+      <pre id="commandOutput" hidden aria-live="polite"></pre>
+    </dialog>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="src/app.js" defer></script>
+    <script type="module" src="src/engine.js"></script>
+  </body>
+</html>

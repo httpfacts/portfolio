@@ -1,27 +1,52 @@
-# Anjali Shukla | 3D Engineering Portfolio
+# Anjali Shukla | Cloud & DevOps Engineering Portfolio
 
-Complete static HTML, CSS and JavaScript website. Three.js and the software-rendered Canvas 3D fallback are included locally. No Node.js build, npm installation, API key or backend is required. All website files and local assets are included.
+Interactive engineering portfolio focused on cloud infrastructure, delivery automation, and AI-assisted tooling.
 
-## Preview on Windows
+**Live site:** [View portfolio](https://portfolio-theta-bice-60.vercel.app/)
 
-1. Extract the entire ZIP into a folder.
-2. Open PowerShell or VS Code's terminal in that folder.
-3. Run `py -m http.server 8080` (or `python -m http.server 8080`).
-4. Visit http://localhost:8080. Use an HTTP server rather than opening index.html directly, because JavaScript module imports may be blocked by file://.
+## Features
 
-## Deploy a static website
+- Interactive, rotatable and explodable 3D engineering stack (Three.js with a Canvas fallback).
+- NEXUS project showcase, original product screenshots, and reproducible policy classifier evidence.
+- Cloud architecture illustrations, verified AWS credentials, and a downloadable résumé.
+- Accessible, responsive layout and keyboard-accessible command palette.
 
-- GitHub Pages: create a repository, upload the extracted contents (including index.html, assets/ and vendor/) to its root, and configure Pages to publish the main branch root. The included .nojekyll file disables Jekyll processing. GitHub may require a public repository depending on your plan. Review the included résumé and contact details before making public.
-- Other static hosting: publish the extracted folder as the site root. No build command is needed. Keep directory structure intact.
+## Project structure
 
-## Customize
+```text
+portfolio/
+├── index.html
+├── src/
+│   ├── app.js          # UI, project simulation, command palette
+│   ├── engine.js       # WebGL and Canvas 3D engine
+│   └── styles.css      # Layout, visual design, responsiveness
+├── assets/
+│   ├── images/         # Screenshots, badges, diagrams, favicon
+│   ├── documents/      # Downloadable one-page résumé
+│   └── evidence/       # Reproducible NEXUS CLI transcript
+├── vendor/             # Locally vendored Three.js and MIT license
+├── .gitattributes      # First-party code vs vendored libraries
+├── .nojekyll           # GitHub Pages static deployment
+└── README.md
+```
 
-- index.html: greeting, About section, credentials, project text, and social links.
-- styles.css: visual design and responsive layouts.
-- engine.js: interactive 3D engineering stack with WebGL and Canvas fallback.
-- app.js: NEXUS illustrative simulation, command palette, interactive sections.
-- assets/: genuine project recording screenshots, architecture illustrations, badges and reproducible command transcript.
-- vendor/: locally vendored Three.js modules and license.
-- Anjali_Shukla_Cloud_DevOps_Resume.pdf: downloadable résumé (replace with your latest version at the same filename).
+## Run locally
 
-The NEXUS simulation is an illustration, not a live GitHub integration. The credential links and the source repository lead to their respective external services.
+No dependency installation, backend, API keys, or build command required.
+
+```powershell
+py -m http.server 8080
+```
+
+Open [http://localhost:8080](http://localhost:8080). Serve over HTTP rather than opening index.html directly, because browser module imports may be blocked under file://.
+
+## Deployment
+
+- **Vercel:** Framework Preset: Other. Leave the build command empty and serve the repository root. The static files can be served directly.
+- **GitHub Pages:** Publish the main branch, root folder. Relative paths support project-site URLs.
+
+## Maintenance
+
+Update the résumé at `assets/documents/Anjali_Shukla_Cloud_DevOps_Resume.pdf`; the website's download buttons use this path. Edit `index.html` for content and `src/` for styling and behavior.
+
+NEXUS screenshots and classifier transcripts show actual project work; the interactive NEXUS simulation is illustrative and does not connect to live GitHub repositories. Illustrative architecture graphics are labeled. The Three.js license is in `vendor/THREE-LICENSE.txt`.
